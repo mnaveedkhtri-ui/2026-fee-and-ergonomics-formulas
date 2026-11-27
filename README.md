@@ -60,3 +60,13 @@ node test.js
 ```
 
 Licensed under MIT.
+
+---
+
+## 4. Technical Publications &amp; Profiles
+- [Live Open-Source Documentation Page (GitHub Pages)](https://mnaveedkhtri-ui.github.io/2026-fee-and-ergonomics-formulas/)
+- [Hashnode Engineering Notes](https://smartrate-notes.hashnode.dev/the-hidden-math-behind-marketplace-seller-fees-reverse-pricing-formulas-2026-open-notes)
+- [Medium Ergonomics Guide](https://naveedkhtri.medium.com/why-a-standard-29-inch-desk-hurts-your-wrists-and-the-exact-iso-math-to-fix-it-e3132c6391ef)
+- [LinkedIn Pulse Article](https://www.linkedin.com/pulse/how-freelancers-e-commerce-sellers-can-stop-losing-12-naveed-khatri-fnzuf/)
+- [Dev.to Notes](https://dev.to/naveed_khatri_a387d7fe997/the-hidden-math-behind-marketplace-seller-fees-reverse-pricing-formulas-2026-open-notes-3ee1)
+- [Peerlist Builder Profile](https://peerlist.io/naveedkhtri7)
