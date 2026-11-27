@@ -1,0 +1,62 @@
+# 2026 Marketplace Fee & Workspace Ergonomics Reference Formulas
+
+Open-source JavaScript implementations and mathematical specifications for **2026 e-commerce seller fees**, **freelance cross-border FX spread math**, and **ISO 9241-5 workspace ergonomic geometry**.
+
+Maintained by **Muhammad Naveed Khatri**.
+
+---
+
+## 1. Interactive Web Calculators (Zero Signup, Browser-Based)
+
+If you want to run these calculations interactively with live edge-case toggles, reverse pricing solvers, and comparison charts:
+
+### Financial & Marketplace Fee Engines (`SmartRateCalcs`)
+- **[Reverb Fee Calculator (2026)](https://www.smartratecalcs.com/calculators/reverb-fee-calculator)** - Models the 5.0% selling fee ($500 cap above $10,000), 3.19% vs 2.99% Preferred Seller tax-inclusive processing, Bump ads, and reverse target pricing.
+- **[Mercari Fee Calculator (2026)](https://www.smartratecalcs.com/calculators/mercari-fee-calculator)** - Models the flat 10% seller fee across item + buyer shipping, $0 seller processing, 3.6% buyer fee, and $3 Instant Pay vs $0 ACH.
+- **[Venmo Business Fee Calculator (2026)](https://www.smartratecalcs.com/calculators/venmo-business-fee-calculator)** - Models 1.9% + $0.10 QR/In-App, 2.29% + $0.10 Tap to Pay, 3.49% + $0.49 online checkout, and exact reverse gross-up pricing.
+- **[Fiverr Fee Calculator](https://www.smartratecalcs.com/fiverr-fee-calculator)** & **[Payoneer USD Withdrawal Calculator](https://www.smartratecalcs.com/payoneer-fee-calculator)** - Full freelance gig deductions and cross-border FX spreads.
+- **Full Directory:** [https://www.smartratecalcs.com](https://www.smartratecalcs.com)
+
+### Workspace Architecture & Ergonomic Tools (`ModernTrendsNow`)
+- **[Ergonomic Desk Height & Eye-Level Calculator](https://www.moderntrendsnow.store/tools/ergonomic-desk-height-calculator)** - Computes chair pan height, seated desk surface elevation, standing desk preset, footrest gap, and monitor top-bezel clearance using ISO 9241-5 ratios.
+- **[Monitor Viewing Distance, PPI & Desk Load Calculator](https://www.moderntrendsnow.store/tools/monitor-viewing-distance-calculator)** - Calculates Retina optical distance (`3438 / PPI`) and checks C-clamp shear stress on hardwood, MDF, and honeycomb tops.
+- **[Desk Width, Keyboard & XXL Mat Fit Planner](https://www.moderntrendsnow.store/tools/desk-mat-keyboard-fit-calculator)** - Models desktop clearance across 40" to 72" desks for 60%, 75%, TKL, and full keyboards.
+- **[Standing Desk Cable Slack Calculator](https://www.moderntrendsnow.store/tools/standing-desk-cable-slack-calculator)** - Computes minimum cord drop and articulated magnetic spine modules for snag-free sit-stand motion.
+- **Tools Hub:** [https://www.moderntrendsnow.store/tools](https://www.moderntrendsnow.store/tools)
+
+---
+
+## 2. Core Equations Summary
+
+### Reverse Gross-Up Pricing Formula
+To pass percentage fee `r` and fixed fee `f` cleanly onto an invoice so you keep `targetNet`:
+
+```text
+Gross Charge = (Target Net + Fixed Fee) / (1 - Percentage Rate)
+```
+
+### Tax-Inclusive Payment Processing (Reverb)
+```text
+Selling Commission = min(500, max(0.50, (Item + BuyerShipping) * 0.05))
+Payment Processing = ((Item + BuyerShipping + SalesTax) * Rate) + 0.49
+```
+
+### ISO 9241-5 Sitting & Standing Desk Geometry
+```text
+Chair Seat Height (in)  = Total Stature (in) * 0.252
+Sitting Desk Height     = Chair Seat Height + Neutral Elbow Clearance (~9.5 in)
+Standing Desk Height    = Total Stature (in) * 0.618
+Standing Cable Drop     = Max Desk Height + Wall Outlet Distance + 6 in Buffer
+```
+
+---
+
+## 3. Usage & Verification (Node.js)
+
+```bash
+git clone https://github.com/mnaveedkhtri-ui/2026-fee-and-ergonomics-formulas.git
+cd 2026-fee-and-ergonomics-formulas
+node test.js
+```
+
+Licensed under MIT.

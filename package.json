@@ -1,0 +1,19 @@
+{
+  "name": "2026-fee-and-ergonomics-formulas",
+  "version": "1.0.0",
+  "description": "Open-source JavaScript reference formulas for 2026 marketplace/freelance net payouts (Reverb, Mercari, Venmo Business, Fiverr, Payoneer) and ISO 9241-5 workspace ergonomics.",
+  "main": "formulas.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "reverb-fees",
+    "mercari-fees",
+    "venmo-business-fees",
+    "freelance-payout-calculator",
+    "ergonomics",
+    "iso-9241-5"
+  ],
+  "author": "Muhammad Naveed Khatri",
+  "license": "MIT"
+}
