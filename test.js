@@ -2,6 +2,8 @@ const assert = require('assert');
 const {
   calculateReverbPayout,
   calculateMercariPayout,
+  calculateVenmoBusinessPayout,
+  calculateGatewayPayout,
   reverseGrossUpPrice,
   calculateDeskGeometry,
   calculateCableSlackDrop,
@@ -16,17 +18,26 @@ const merc = calculateMercariPayout({ itemPrice: 100, buyerShipping: 15, instant
 assert.strictEqual(merc.sellerFee, 11.5, 'Mercari 10% fee applies to item + buyer shipping');
 assert.strictEqual(merc.netPayout, 85.5, 'Mercari net payout with $3 Instant Pay');
 
-// 3. Reverse Gross-Up (Venmo Business QR 1.9% + $0.10)
+// 3. Venmo Business QR vs Online checkout
+const venmoQr = calculateVenmoBusinessPayout({ grossUsd: 100, mode: 'qr' });
+assert.strictEqual(venmoQr.processingFee, 2.0, 'Venmo QR fee is $2.00 on $100');
+const venmoOnline = calculateVenmoBusinessPayout({ grossUsd: 100, mode: 'online' });
+assert.strictEqual(venmoOnline.processingFee, 3.98, 'Venmo Online fee is $3.98 on $100');
+
+// 4. PayPal Commercial & Reverse Gross-Up
+const pp = calculateGatewayPayout({ grossUsd: 100, percentRate: 0.0349, fixedFeeUsd: 0.49 });
+assert.strictEqual(pp.netPayout, 96.02, 'PayPal net payout on $100');
 const gross = reverseGrossUpPrice(100, 0.019, 0.10);
 assert.strictEqual(gross, 102.04, 'Venmo QR reverse gross-up for $100 net');
 
-// 4. ISO 9241-5 Desk Height Geometry (175 cm)
+// 5. ISO 9241-5 Desk Height Geometry (175 cm)
 const geom = calculateDeskGeometry({ heightCm: 175, shoeInches: 0.5 });
 assert(geom.sittingDeskIn >= 26.5 && geom.sittingDeskIn <= 27.6, 'Seated height within ergonomic range');
 assert(geom.standingDeskIn >= 42.0 && geom.standingDeskIn <= 43.5, 'Standing height within ergonomic range');
+assert(geom.mismatchVs29InDesk > 1.5, '29-inch fixed desk sits noticeably high for 175cm stature');
 
-// 5. Standing Desk Cable Slack
+// 6. Standing Desk Cable Slack
 const cable = calculateCableSlackDrop({ maxDeskHeightIn: 48, wallOffsetIn: 18, safetyBufferIn: 6 });
 assert.strictEqual(cable.totalDropInches, 72, 'Total cord drop equals 72 inches');
 
-console.log('All 5 formula verification tests passed cleanly.');
+console.log('All 6 open-source formula verification test suites passed cleanly.');

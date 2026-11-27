@@ -11,6 +11,7 @@ Maintained by **Muhammad Naveed Khatri**.
 If you want to run these calculations interactively with live edge-case toggles, reverse pricing solvers, and comparison charts:
 
 ### Financial & Marketplace Fee Engines (`SmartRateCalcs`)
+- **[2026 Marketplace Fee & Freelance Payout Benchmark Index (CC BY 4.0 CSV/JSON)](https://www.smartratecalcs.com/research/2026-marketplace-fee-index)** - Audited 18-platform benchmark dataset, Open REST JSON API (`GET https://www.smartratecalcs.com/api/v1/rates`), and [OpenAPI 3.1 Spec](https://www.smartratecalcs.com/openapi.json).
 - **[Reverb Fee Calculator (2026)](https://www.smartratecalcs.com/calculators/reverb-fee-calculator)** - Models the 5.0% selling fee ($500 cap above $10,000), 3.19% vs 2.99% Preferred Seller tax-inclusive processing, Bump ads, and reverse target pricing.
 - **[Mercari Fee Calculator (2026)](https://www.smartratecalcs.com/calculators/mercari-fee-calculator)** - Models the flat 10% seller fee across item + buyer shipping, $0 seller processing, 3.6% buyer fee, and $3 Instant Pay vs $0 ACH.
 - **[Venmo Business Fee Calculator (2026)](https://www.smartratecalcs.com/calculators/venmo-business-fee-calculator)** - Models 1.9% + $0.10 QR/In-App, 2.29% + $0.10 Tap to Pay, 3.49% + $0.49 online checkout, and exact reverse gross-up pricing.
@@ -18,6 +19,7 @@ If you want to run these calculations interactively with live edge-case toggles,
 - **Full Directory:** [https://www.smartratecalcs.com](https://www.smartratecalcs.com)
 
 ### Workspace Architecture & Ergonomic Tools (`ModernTrendsNow`)
+- **[2026 ISO 9241-5 Desk Height & Ergonomics Open Dataset (CC BY 4.0 CSV/JSON)](https://www.moderntrendsnow.store/research/2026-ergonomic-desk-standards)** - Anthropometric geometry matrix across heights 152 cm to 193 cm with downloadable CSV/JSON benchmarks.
 - **[Ergonomic Desk Height & Eye-Level Calculator](https://www.moderntrendsnow.store/tools/ergonomic-desk-height-calculator)** - Computes chair pan height, seated desk surface elevation, standing desk preset, footrest gap, and monitor top-bezel clearance using ISO 9241-5 ratios.
 - **[Monitor Viewing Distance, PPI & Desk Load Calculator](https://www.moderntrendsnow.store/tools/monitor-viewing-distance-calculator)** - Calculates Retina optical distance (`3438 / PPI`) and checks C-clamp shear stress on hardwood, MDF, and honeycomb tops.
 - **[Desk Width, Keyboard & XXL Mat Fit Planner](https://www.moderntrendsnow.store/tools/desk-mat-keyboard-fit-calculator)** - Models desktop clearance across 40" to 72" desks for 60%, 75%, TKL, and full keyboards.
@@ -63,7 +65,7 @@ Licensed under MIT.
 
 ---
 
-## 4. Technical Publications &amp; Profiles
+## 4. Technical Publications & Profiles
 - [Live Open-Source Documentation Page (GitHub Pages)](https://mnaveedkhtri-ui.github.io/2026-fee-and-ergonomics-formulas/)
 - [Hashnode Engineering Notes](https://smartrate-notes.hashnode.dev/the-hidden-math-behind-marketplace-seller-fees-reverse-pricing-formulas-2026-open-notes)
 - [Medium Ergonomics Guide](https://naveedkhtri.medium.com/why-a-standard-29-inch-desk-hurts-your-wrists-and-the-exact-iso-math-to-fix-it-e3132c6391ef)

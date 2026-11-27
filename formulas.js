@@ -1,8 +1,9 @@
 /**
  * Open-Source Reference Formulas (2026 Specifications)
- * Interactive web editions:
- * - Financial Calculators: https://www.smartratecalcs.com
- * - Workspace Ergonomics: https://www.moderntrendsnow.store/tools
+ * Author: Muhammad Naveed Khatri
+ * Full Datasets & Interactive Editions:
+ * - Marketplace Fee Benchmark & JSON API: https://www.smartratecalcs.com/research/2026-marketplace-fee-index
+ * - Ergonomic Desk Geometry Dataset: https://www.moderntrendsnow.store/research/2026-ergonomic-desk-standards
  */
 
 function round2(n) {
@@ -12,7 +13,7 @@ function round2(n) {
 /**
  * 2026 Reverb Seller Fee & Net Payout
  * - Selling fee: 5.0% on (itemPrice + buyerShipping), min $0.50, capped at $500
- * - Processing fee: 3.19% + $0.49 (or 2.99% for Preferred Sellers) on (itemPrice + buyerShipping + stateTax)
+ * - Processing fee: 3.19% + $0.49 (or 2.99% Preferred) on (itemPrice + buyerShipping + salesTax)
  */
 function calculateReverbPayout({
   itemPrice,
@@ -67,6 +68,41 @@ function calculateMercariPayout({
 }
 
 /**
+ * 2026 Venmo Business Profile Payout
+ * - QR / In-App: 1.9% + $0.10
+ * - Tap to Pay: 2.29% + $0.10
+ * - Online Checkout: 3.49% + $0.49
+ */
+function calculateVenmoBusinessPayout({ grossUsd, mode = 'qr', instantTransfer = false }) {
+  const schedules = {
+    qr: { rate: 0.019, fixed: 0.1 },
+    tap: { rate: 0.0229, fixed: 0.1 },
+    online: { rate: 0.0349, fixed: 0.49 },
+  };
+  const cfg = schedules[mode] || schedules.qr;
+  const processingFee = round2(grossUsd * cfg.rate + cfg.fixed);
+  const netAfterProcessing = round2(grossUsd - processingFee);
+  const transferFee = instantTransfer ? Math.min(25, round2(netAfterProcessing * 0.0175)) : 0;
+  return {
+    processingFee,
+    instantTransferFee: transferFee,
+    netPayout: round2(netAfterProcessing - transferFee),
+  };
+}
+
+/**
+ * 2026 PayPal Commercial & Stripe Card Net Payout
+ */
+function calculateGatewayPayout({ grossUsd, percentRate = 0.0349, fixedFeeUsd = 0.49, fxSpreadRate = 0 }) {
+  const totalFee = round2(grossUsd * (percentRate + fxSpreadRate) + fixedFeeUsd);
+  return {
+    totalFee,
+    netPayout: round2(grossUsd - totalFee),
+    effectiveTakeRatePct: round2((totalFee / grossUsd) * 100),
+  };
+}
+
+/**
  * Closed-Form Reverse Gross-Up Pricing Equation
  * Exact gross invoice amount so seller walks away with targetNet after percentage + fixed fee.
  */
@@ -93,6 +129,7 @@ function calculateDeskGeometry({ heightCm, shoeInches = 0.5, uprightPosture = tr
     sittingDeskCm: round2(sittingDeskIn * 2.54),
     standingDeskIn,
     standingDeskCm: round2(standingDeskIn * 2.54),
+    mismatchVs29InDesk: round2(29.0 - sittingDeskIn),
   };
 }
 
@@ -111,6 +148,8 @@ function calculateCableSlackDrop({ maxDeskHeightIn = 48, wallOffsetIn = 18, safe
 module.exports = {
   calculateReverbPayout,
   calculateMercariPayout,
+  calculateVenmoBusinessPayout,
+  calculateGatewayPayout,
   reverseGrossUpPrice,
   calculateDeskGeometry,
   calculateCableSlackDrop,

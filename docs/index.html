@@ -4,52 +4,110 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="index, follow" />
-  <title>2026 Marketplace Fee &amp; ISO 9241-5 Workspace Formulas | Muhammad Naveed Khatri</title>
-  <meta name="description" content="Open-source reference formulas and browser calculators for Reverb, Mercari, Venmo Business, Fiverr, Payoneer net payouts and ISO 9241-5 standing desk ergonomics." />
+  <title>2026 Marketplace Fee &amp; ISO 9241-5 Workspace Formulas | Open Interactive Playground</title>
+  <meta name="description" content="Open-source reference formulas, live browser simulator, JSON API links, and reverse pricing equations for Reverb, Mercari, Venmo Business, Stripe, PayPal, and ISO 9241-5 ergonomics." />
   <link rel="canonical" href="https://mnaveedkhtri-ui.github.io/2026-fee-and-ergonomics-formulas/" />
+  <link rel="me" href="https://github.com/mnaveedkhtri-ui" />
+  <link rel="me" href="https://peerlist.io/naveedkhtri7" />
+  <link rel="me" href="https://www.smartratecalcs.com/about" />
+  <link rel="me" href="https://www.moderntrendsnow.store/about" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareSourceCode",
+    "name": "2026 Marketplace Fee & Workspace Ergonomics Formulas",
+    "codeRepository": "https://github.com/mnaveedkhtri-ui/2026-fee-and-ergonomics-formulas",
+    "programmingLanguage": "JavaScript",
+    "license": "https://opensource.org/licenses/MIT",
+    "author": {
+      "@type": "Person",
+      "name": "Muhammad Naveed Khatri",
+      "url": "https://www.smartratecalcs.com/about"
+    },
+    "isBasedOn": [
+      "https://www.smartratecalcs.com/research/2026-marketplace-fee-index",
+      "https://www.moderntrendsnow.store/research/2026-ergonomic-desk-standards"
+    ]
+  }
+  </script>
   <style>
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #07090e; color: #e2e8f0; max-width: 880px; margin: 0 auto; padding: 40px 20px; line-height: 1.7; }
-    h1, h2 { color: #ffffff; }
-    h1 { font-size: 2rem; margin-bottom: 8px; }
-    h2 { font-size: 1.35rem; margin-top: 32px; border-bottom: 1px solid #1e293b; padding-bottom: 8px; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #07090e; color: #e2e8f0; max-width: 960px; margin: 0 auto; padding: 36px 20px; line-height: 1.65; }
+    h1, h2, h3 { color: #ffffff; }
+    h1 { font-size: 2rem; margin-bottom: 6px; }
+    h2 { font-size: 1.3rem; margin-top: 28px; border-bottom: 1px solid #1e293b; padding-bottom: 8px; }
     a { color: #fbbf24; text-decoration: underline; }
     code, pre { background: #0f172a; border: 1px solid #1e293b; border-radius: 8px; padding: 2px 6px; font-family: Consolas, monospace; color: #34d399; }
-    pre { padding: 16px; overflow-x: auto; }
-    .card { background: #0c101b; border: 1px solid #1e293b; border-radius: 12px; padding: 20px; margin: 16px 0; }
+    pre { padding: 14px; overflow-x: auto; font-size: 0.85rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+    .card { background: #0c101b; border: 1px solid #1e293b; border-radius: 14px; padding: 20px; margin: 16px 0; }
+    label { display: block; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: #94a3b8; margin-bottom: 6px; font-weight: 700; }
+    input, select { width: 100%; box-sizing: border-box; background: #07090e; color: #fff; border: 1px solid #334155; border-radius: 8px; padding: 9px 12px; font-size: 0.95rem; font-family: Consolas, monospace; margin-bottom: 12px; }
+    .metric { background: #07090e; border: 1px solid #1e293b; border-radius: 10px; padding: 12px; }
+    .metric span { display: block; font-size: 0.72rem; color: #94a3b8; text-transform: uppercase; }
+    .metric strong { font-size: 1.25rem; color: #34d399; font-family: Consolas, monospace; }
     ul { padding-left: 20px; }
-    li { margin-bottom: 10px; }
+    li { margin-bottom: 8px; }
   </style>
 </head>
 <body>
-  <h1>2026 Marketplace Fee &amp; Ergonomics Formulas</h1>
-  <p>Maintained by <strong>Muhammad Naveed Khatri</strong> | Source code: <a href="https://github.com/mnaveedkhtri-ui/2026-fee-and-ergonomics-formulas">GitHub Repository</a></p>
+  <h1>2026 Marketplace Fee &amp; Ergonomics Open Formulas</h1>
+  <p>Maintained by <strong>Muhammad Naveed Khatri</strong> | MIT Open Source: <a href="https://github.com/mnaveedkhtri-ui/2026-fee-and-ergonomics-formulas">GitHub Repo</a> | Open API: <a href="https://www.smartratecalcs.com/api/v1/rates">JSON Rates API</a></p>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Live Reverse Payout Simulator</h3>
+      <label for="gross">Target Net or Gross Amount (USD)</label>
+      <input id="gross" type="number" value="250" min="1" step="1" />
+      <label for="sched">Platform Fee Schedule</label>
+      <select id="sched">
+        <option value="0.0819,0.49">Reverb Standard (5% + 3.19% + $0.49)</option>
+        <option value="0.10,0">Mercari Seller (10% Flat)</option>
+        <option value="0.019,0.10">Venmo Business QR (1.9% + $0.10)</option>
+        <option value="0.0349,0.49">PayPal Goods &amp; Services (3.49% + $0.49)</option>
+        <option value="0.029,0.30">Stripe Domestic Card (2.9% + $0.30)</option>
+        <option value="0.1325,0.30">eBay Managed Payments (13.25% + $0.30)</option>
+        <option value="0.10,0">Upwork Freelancer (10% Flat)</option>
+      </select>
+      <div class="grid">
+        <div class="metric"><span>Net After Fee</span><strong id="out-net">$229.04</strong></div>
+        <div class="metric"><span>Gross Invoice Needed</span><strong id="out-rev">$272.83</strong></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Live ISO 9241-5 Desk Geometry Check</h3>
+      <label for="cm">User Height (cm)</label>
+      <input id="cm" type="number" value="175" min="140" max="215" step="1" />
+      <div class="grid">
+        <div class="metric"><span>Seated Desk Height</span><strong id="out-sit">27.0&quot; (68.6 cm)</strong></div>
+        <div class="metric"><span>Standing Desk Height</span><strong id="out-stand">42.9&quot; (108.9 cm)</strong></div>
+      </div>
+      <p style="font-size:0.85rem;color:#94a3b8;margin-top:12px;">29-inch fixed desk mismatch: <strong id="out-delta" style="color:#fb7185;">+2.0&quot; too high</strong></p>
+    </div>
+  </div>
 
   <div class="card">
-    <h2>1. Live Interactive Financial &amp; Fee Calculators (SmartRateCalcs)</h2>
+    <h2>1. Open Benchmark Datasets &amp; Flagship Calculators (SmartRateCalcs)</h2>
     <ul>
-      <li><a href="https://www.smartratecalcs.com/calculators/reverb-fee-calculator">Reverb Fee Calculator (2026)</a>: 5.0% selling commission capped at $500 above $10,000, plus 3.19% (or 2.99% Preferred) tax-inclusive processing + $0.49.</li>
-      <li><a href="https://www.smartratecalcs.com/calculators/mercari-fee-calculator">Mercari Fee Calculator (2026)</a>: Flat 10% seller fee applied to item price plus buyer-paid shipping, $0 payment processing, 3.6% buyer fee, and $3 Instant Pay vs $0 ACH.</li>
-      <li><a href="https://www.smartratecalcs.com/calculators/venmo-business-fee-calculator">Venmo Business Fee Calculator (2026)</a>: 1.9% + $0.10 QR/In-App, 2.29% + $0.10 Tap to Pay, 3.49% + $0.49 Online Checkout, plus reverse gross-up invoice pricing.</li>
-      <li><a href="https://www.smartratecalcs.com/fiverr-fee-calculator">Fiverr Fee Calculator</a> &amp; <a href="https://www.smartratecalcs.com/payoneer-fee-calculator">Payoneer USD Withdrawal Calculator</a>: Full freelancer net payout math.</li>
-      <li><a href="https://www.smartratecalcs.com/">Full SmartRateCalcs Directory</a></li>
+      <li><a href="https://www.smartratecalcs.com/research/2026-marketplace-fee-index">2026 Marketplace Fee &amp; Freelance Payout Benchmark Index (CC BY 4.0 CSV/JSON Dataset)</a></li>
+      <li><a href="https://www.smartratecalcs.com/api/v1/rates">Public REST JSON API: GET /api/v1/rates</a> (<a href="https://www.smartratecalcs.com/openapi.json">OpenAPI 3.1 Spec</a>)</li>
+      <li><a href="https://www.smartratecalcs.com/calculators/reverb-fee-calculator">Reverb Fee Calculator (2026)</a> &bull; <a href="https://www.smartratecalcs.com/calculators/mercari-fee-calculator">Mercari Fee Calculator</a> &bull; <a href="https://www.smartratecalcs.com/calculators/venmo-business-fee-calculator">Venmo Business Calculator</a></li>
+      <li><a href="https://www.smartratecalcs.com/fiverr-fee-calculator">Fiverr Fee Calculator</a> &bull; <a href="https://www.smartratecalcs.com/payoneer-fee-calculator">Payoneer Withdrawal Calculator</a> &bull; <a href="https://www.smartratecalcs.com/">Full Calculator Directory</a></li>
     </ul>
   </div>
 
   <div class="card">
-    <h2>2. Workspace Architecture &amp; Ergonomic Calculators (ModernTrendsNow)</h2>
+    <h2>2. ISO 9241-5 Ergonomic Research &amp; Workspace Tools (ModernTrendsNow)</h2>
     <ul>
-      <li><a href="https://www.moderntrendsnow.store/tools/ergonomic-desk-height-calculator">Ergonomic Desk Height &amp; Eye-Level Calculator</a>: ISO 9241-5 chair pan, sitting height, standing height, footrest gap, and monitor riser clearance.</li>
-      <li><a href="https://www.moderntrendsnow.store/tools/monitor-viewing-distance-calculator">Monitor Viewing Distance, PPI &amp; Desk Load Calculator</a>: Retina pixel threshold (`3438 / PPI`) and C-clamp load safety for dual displays.</li>
-      <li><a href="https://www.moderntrendsnow.store/tools/desk-mat-keyboard-fit-calculator">Desk Width, Keyboard &amp; XXL Mat Fit Planner</a>: Horizontal clearance across 40&quot; to 72&quot; desks.</li>
-      <li><a href="https://www.moderntrendsnow.store/tools/standing-desk-cable-slack-calculator">Dynamic Standing Desk Cable Slack Calculator</a>: Cord travel drop and magnetic spine vertebrae count.</li>
-      <li><a href="https://www.moderntrendsnow.store/tools">All Workspace Engineering Tools</a></li>
+      <li><a href="https://www.moderntrendsnow.store/research/2026-ergonomic-desk-standards">2026 ISO 9241-5 &amp; ANSI/BIFMA Desk Geometry Benchmark Dataset (CC BY 4.0 CSV/JSON)</a></li>
+      <li><a href="https://www.moderntrendsnow.store/tools/ergonomic-desk-height-calculator">Ergonomic Desk Height &amp; Eye-Level Calculator</a></li>
+      <li><a href="https://www.moderntrendsnow.store/tools/monitor-viewing-distance-calculator">Monitor Viewing Distance, PPI &amp; Desk Load Calculator</a></li>
+      <li><a href="https://www.moderntrendsnow.store/tools/desk-mat-keyboard-fit-calculator">Desk Width, Keyboard &amp; XXL Mat Fit Planner</a></li>
+      <li><a href="https://www.moderntrendsnow.store/tools/standing-desk-cable-slack-calculator">Dynamic Standing Desk Cable Slack Calculator</a></li>
     </ul>
   </div>
 
-  <h2>3. Closed-Form Reverse Pricing Equation</h2>
-  <pre>Gross Charge = (Target Net + Fixed Fee) / (1 - Percentage Rate)</pre>
-
-  <h2>4. Technical Articles &amp; Profiles</h2>
+  <h2>3. Published Research &amp; Author Identities</h2>
   <ul>
     <li><a href="https://smartrate-notes.hashnode.dev/the-hidden-math-behind-marketplace-seller-fees-reverse-pricing-formulas-2026-open-notes">Hashnode Engineering Notes: 2026 Marketplace Fee Math</a></li>
     <li><a href="https://naveedkhtri.medium.com/why-a-standard-29-inch-desk-hurts-your-wrists-and-the-exact-iso-math-to-fix-it-e3132c6391ef">Medium Guide: Fixing the 29-Inch Fixed Desk Ergonomic Problem</a></li>
@@ -57,5 +115,33 @@
     <li><a href="https://dev.to/naveed_khatri_a387d7fe997/the-hidden-math-behind-marketplace-seller-fees-reverse-pricing-formulas-2026-open-notes-3ee1">Dev.to Engineering Breakdown</a></li>
     <li><a href="https://peerlist.io/naveedkhtri7">Peerlist Maker Profile</a></li>
   </ul>
+
+  <script>
+    function updateFee() {
+      var amt = parseFloat(document.getElementById('gross').value) || 0;
+      var parts = document.getElementById('sched').value.split(',');
+      var r = parseFloat(parts[0]), f = parseFloat(parts[1]);
+      var fee = amt * r + f;
+      var net = Math.max(0, amt - fee);
+      var rev = (amt + f) / (1 - r);
+      document.getElementById('out-net').textContent = '$' + net.toFixed(2);
+      document.getElementById('out-rev').textContent = '$' + rev.toFixed(2);
+    }
+    function updateErgo() {
+      var cm = parseFloat(document.getElementById('cm').value) || 175;
+      var eff = cm / 2.54 + 0.5;
+      var sit = eff * 0.252 + 9.5;
+      var stand = eff * 0.618;
+      var delta = 29.0 - sit;
+      document.getElementById('out-sit').textContent = sit.toFixed(1) + '" (' + (sit * 2.54).toFixed(1) + ' cm)';
+      document.getElementById('out-stand').textContent = stand.toFixed(1) + '" (' + (stand * 2.54).toFixed(1) + ' cm)';
+      document.getElementById('out-delta').textContent = (delta > 0 ? '+' + delta.toFixed(1) + '" too high' : delta.toFixed(1) + '" (OK)');
+    }
+    document.getElementById('gross').addEventListener('input', updateFee);
+    document.getElementById('sched').addEventListener('change', updateFee);
+    document.getElementById('cm').addEventListener('input', updateErgo);
+    updateFee();
+    updateErgo();
+  </script>
 </body>
 </html>
