@@ -75,14 +75,14 @@
     </div>
 
     <div class="card">
-      <h3>Live ISO 9241-5 Desk Geometry Check</h3>
+      <h3>Live ISO 9241-5 Desk &amp; Footrest Check</h3>
       <label for="cm">User Height (cm)</label>
       <input id="cm" type="number" value="175" min="140" max="215" step="1" />
       <div class="grid">
         <div class="metric"><span>Seated Desk Height</span><strong id="out-sit">27.0&quot; (68.6 cm)</strong></div>
         <div class="metric"><span>Standing Desk Height</span><strong id="out-stand">42.9&quot; (108.9 cm)</strong></div>
       </div>
-      <p style="font-size:0.85rem;color:#94a3b8;margin-top:12px;">29-inch fixed desk mismatch: <strong id="out-delta" style="color:#fb7185;">+2.0&quot; too high</strong></p>
+      <p style="font-size:0.85rem;color:#94a3b8;margin-top:12px;">29-inch fixed desk mismatch: <strong id="out-delta" style="color:#fb7185;">+2.0&quot; too high</strong> | Footrest Lift: <strong id="out-foot" style="color:#34d399;">+2.0&quot;</strong></p>
     </div>
   </div>
 
@@ -100,6 +100,7 @@
     <h2>2. ISO 9241-5 Ergonomic Research &amp; Workspace Tools (ModernTrendsNow)</h2>
     <ul>
       <li><a href="https://www.moderntrendsnow.store/research/2026-ergonomic-desk-standards">2026 ISO 9241-5 &amp; ANSI/BIFMA Desk Geometry Benchmark Dataset (CC BY 4.0 CSV/JSON)</a></li>
+      <li><a href="https://www.moderntrendsnow.store/tools/chair-footrest-height-calculator">Office Chair &amp; Footrest Height Calculator</a> &bull; <a href="https://www.moderntrendsnow.store/blog/office-chair-with-footrest-ergonomic-guide">Office Chair with Footrest vs Under-Desk Footrest Guide</a></li>
       <li><a href="https://www.moderntrendsnow.store/tools/ergonomic-desk-height-calculator">Ergonomic Desk Height &amp; Eye-Level Calculator</a></li>
       <li><a href="https://www.moderntrendsnow.store/tools/monitor-viewing-distance-calculator">Monitor Viewing Distance, PPI &amp; Desk Load Calculator</a></li>
       <li><a href="https://www.moderntrendsnow.store/tools/desk-mat-keyboard-fit-calculator">Desk Width, Keyboard &amp; XXL Mat Fit Planner</a></li>
@@ -130,12 +131,15 @@
     function updateErgo() {
       var cm = parseFloat(document.getElementById('cm').value) || 175;
       var eff = cm / 2.54 + 0.5;
-      var sit = eff * 0.252 + 9.5;
+      var natSeat = eff * 0.252;
+      var sit = natSeat + 9.5;
       var stand = eff * 0.618;
       var delta = 29.0 - sit;
+      var lift = Math.max(0, 19.5 - natSeat);
       document.getElementById('out-sit').textContent = sit.toFixed(1) + '" (' + (sit * 2.54).toFixed(1) + ' cm)';
       document.getElementById('out-stand').textContent = stand.toFixed(1) + '" (' + (stand * 2.54).toFixed(1) + ' cm)';
       document.getElementById('out-delta').textContent = (delta > 0 ? '+' + delta.toFixed(1) + '" too high' : delta.toFixed(1) + '" (OK)');
+      document.getElementById('out-foot').textContent = lift > 0.5 ? '+' + lift.toFixed(1) + '" (' + (lift * 2.54).toFixed(1) + ' cm)' : '0" (Optional)';
     }
     document.getElementById('gross').addEventListener('input', updateFee);
     document.getElementById('sched').addEventListener('change', updateFee);

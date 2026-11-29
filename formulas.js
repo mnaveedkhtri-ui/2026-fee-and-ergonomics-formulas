@@ -134,6 +134,23 @@ function calculateDeskGeometry({ heightCm, shoeInches = 0.5, uprightPosture = tr
 }
 
 /**
+ * ISO 9241-5 Office Chair & Under-Desk Footrest Lift Calibration
+ */
+function calculateChairFootrestLift({ heightCm, deskHeightIn = 29.0, shoeInches = 0.5, mode = 'upright' }) {
+  const heightIn = heightCm / 2.54 + shoeInches;
+  const naturalPoplitealSeatIn = round2(heightIn * 0.252);
+  const elbowClearance = mode === 'upright' ? 9.5 : 8.8;
+  const deskMatchedSeatIn = round2(deskHeightIn - elbowClearance);
+  const footrestLiftIn = round2(Math.max(0, deskMatchedSeatIn - naturalPoplitealSeatIn));
+  return {
+    naturalPoplitealSeatIn,
+    deskMatchedSeatIn,
+    footrestLiftIn,
+    footrestLiftCm: round2(footrestLiftIn * 2.54),
+  };
+}
+
+/**
  * Standing Desk Cable Slack Equation (ANSI/BIFMA elevation clearance)
  */
 function calculateCableSlackDrop({ maxDeskHeightIn = 48, wallOffsetIn = 18, safetyBufferIn = 6 }) {
@@ -152,5 +169,6 @@ module.exports = {
   calculateGatewayPayout,
   reverseGrossUpPrice,
   calculateDeskGeometry,
+  calculateChairFootrestLift,
   calculateCableSlackDrop,
 };

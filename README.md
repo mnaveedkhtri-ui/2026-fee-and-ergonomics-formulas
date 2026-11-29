@@ -20,6 +20,7 @@ If you want to run these calculations interactively with live edge-case toggles,
 
 ### Workspace Architecture & Ergonomic Tools (`ModernTrendsNow`)
 - **[2026 ISO 9241-5 Desk Height & Ergonomics Open Dataset (CC BY 4.0 CSV/JSON)](https://www.moderntrendsnow.store/research/2026-ergonomic-desk-standards)** - Anthropometric geometry matrix across heights 152 cm to 193 cm with downloadable CSV/JSON benchmarks.
+- **[Office Chair & Footrest Height Calculator](https://www.moderntrendsnow.store/tools/chair-footrest-height-calculator)** & **[Office Chair with Footrest vs Under-Desk Guide](https://www.moderntrendsnow.store/blog/office-chair-with-footrest-ergonomic-guide)** - Calculates popliteal seat height, fixed 29-inch desk chair lift, and retractable vs floor footrest ergonomics.
 - **[Ergonomic Desk Height & Eye-Level Calculator](https://www.moderntrendsnow.store/tools/ergonomic-desk-height-calculator)** - Computes chair pan height, seated desk surface elevation, standing desk preset, footrest gap, and monitor top-bezel clearance using ISO 9241-5 ratios.
 - **[Monitor Viewing Distance, PPI & Desk Load Calculator](https://www.moderntrendsnow.store/tools/monitor-viewing-distance-calculator)** - Calculates Retina optical distance (`3438 / PPI`) and checks C-clamp shear stress on hardwood, MDF, and honeycomb tops.
 - **[Desk Width, Keyboard & XXL Mat Fit Planner](https://www.moderntrendsnow.store/tools/desk-mat-keyboard-fit-calculator)** - Models desktop clearance across 40" to 72" desks for 60%, 75%, TKL, and full keyboards.

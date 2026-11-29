@@ -6,6 +6,7 @@ const {
   calculateGatewayPayout,
   reverseGrossUpPrice,
   calculateDeskGeometry,
+  calculateChairFootrestLift,
   calculateCableSlackDrop,
 } = require('./formulas');
 
@@ -40,4 +41,8 @@ assert(geom.mismatchVs29InDesk > 1.5, '29-inch fixed desk sits noticeably high f
 const cable = calculateCableSlackDrop({ maxDeskHeightIn: 48, wallOffsetIn: 18, safetyBufferIn: 6 });
 assert.strictEqual(cable.totalDropInches, 72, 'Total cord drop equals 72 inches');
 
-console.log('All 6 open-source formula verification test suites passed cleanly.');
+// 7. Office Chair & Under-Desk Footrest Lift (173 cm on fixed 29" desk)
+const chairFit = calculateChairFootrestLift({ heightCm: 173, deskHeightIn: 29.0, shoeInches: 0.5 });
+assert(chairFit.footrestLiftIn >= 1.8 && chairFit.footrestLiftIn <= 2.6, 'Footrest lift matches 173cm height on 29in desk');
+
+console.log('All 7 open-source formula verification test suites passed cleanly.');
