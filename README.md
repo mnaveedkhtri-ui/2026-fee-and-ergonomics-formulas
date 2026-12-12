@@ -25,6 +25,10 @@ If you want to run these calculations interactively with live edge-case toggles,
 - **[Monitor Viewing Distance, PPI & Desk Load Calculator](https://www.moderntrendsnow.store/tools/monitor-viewing-distance-calculator)** - Calculates Retina optical distance (`3438 / PPI`) and checks C-clamp shear stress on hardwood, MDF, and honeycomb tops.
 - **[Desk Width, Keyboard & XXL Mat Fit Planner](https://www.moderntrendsnow.store/tools/desk-mat-keyboard-fit-calculator)** - Models desktop clearance across 40" to 72" desks for 60%, 75%, TKL, and full keyboards.
 - **[Standing Desk Cable Slack Calculator](https://www.moderntrendsnow.store/tools/standing-desk-cable-slack-calculator)** - Computes minimum cord drop and articulated magnetic spine modules for snag-free sit-stand motion.
+- **[10,000 Steps to Miles, City Blocks &amp; Calories Calculator](https://www.moderntrendsnow.store/tools/steps-to-miles-calculator)** - Converts step counts by height and stride ratio alongside walking pad pace duration and ACSM MET burn.
+- **[Average Typing Speed Chart &amp; Live WPM Test](https://www.moderntrendsnow.store/tools/average-typing-speed-test)** - Measures Net WPM, CPM, accuracy percentage, and typing speed bell curve percentile vs the 40 WPM global baseline.
+- **[Lumens to Watts Converter &amp; Desk Lux Calculator](https://www.moderntrendsnow.store/tools/lumens-to-watts-calculator)** - Converts brightness in lumens (150, 450, 800, 850, 1600 lm) into LED, CFL, halogen, and classic incandescent wattages.
+- **[Where &amp; How to Oil a Walking Pad (30-Hour Rule)](https://www.moderntrendsnow.store/blog/how-to-lubricate-and-oil-a-walking-pad-guide)** - Silicone deck maintenance protocol to eliminate motor overheating and belt friction.
 - **Tools Hub:** [https://www.moderntrendsnow.store/tools](https://www.moderntrendsnow.store/tools)
 
 ---
@@ -42,6 +46,13 @@ Gross Charge = (Target Net + Fixed Fee) / (1 - Percentage Rate)
 ```text
 Selling Commission = min(500, max(0.50, (Item + BuyerShipping) * 0.05))
 Payment Processing = ((Item + BuyerShipping + SalesTax) * Rate) + 0.49
+```
+
+### LED Efficacy &amp; Optical Power Math
+```text
+Bulb Watts         = Lumens / Luminous Efficacy (Standard LED ~85 lm/W)
+Walking Distance   = (Steps * Step Length Inches) / 63,360
+Net Typing WPM     = (Correct Characters / 5) / Elapsed Minutes
 ```
 
 ### ISO 9241-5 Sitting & Standing Desk Geometry
@@ -68,6 +79,9 @@ Licensed under MIT.
 
 ## 4. Technical Publications & Profiles
 - [Live Open-Source Documentation Page (GitHub Pages)](https://mnaveedkhtri-ui.github.io/2026-fee-and-ergonomics-formulas/)
+- [Hashnode 2026 Benchmarks (Lighting, Walking Pad & Typing Speed)](https://smartrate-notes.hashnode.dev/home-office-lighting-walking-pad-and-typing-benchmarks)
+- [Medium Field Log (10,000 Under-Desk Steps & Belt Care)](https://naveedkhtri.medium.com/i-tracked-10-000-walking-pad-steps-a-day-under-my-desk-here-is-the-real-time-calorie-and-belt-f094e38df5f0)
+- [LinkedIn Pulse (Desk Calibration & Glare Control)](https://www.linkedin.com/pulse/3-small-desk-calibration-tweaks-immediately-cut-eye-strain-khatri-sx7jf/)
 - [Hashnode Engineering Notes](https://smartrate-notes.hashnode.dev/the-hidden-math-behind-marketplace-seller-fees-reverse-pricing-formulas-2026-open-notes)
 - [Medium Ergonomics Guide](https://naveedkhtri.medium.com/why-a-standard-29-inch-desk-hurts-your-wrists-and-the-exact-iso-math-to-fix-it-e3132c6391ef)
 - [LinkedIn Pulse Article](https://www.linkedin.com/pulse/how-freelancers-e-commerce-sellers-can-stop-losing-12-naveed-khatri-fnzuf/)
