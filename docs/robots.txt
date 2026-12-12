@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mnaveedkhtri-ui.github.io/2026-fee-and-ergonomics-formulas/sitemap.xml
