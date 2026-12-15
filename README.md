@@ -28,6 +28,12 @@ If you want to run these calculations interactively with live edge-case toggles,
 - **[10,000 Steps to Miles, City Blocks &amp; Calories Calculator](https://www.moderntrendsnow.store/tools/steps-to-miles-calculator)** - Converts step counts by height and stride ratio alongside walking pad pace duration and ACSM MET burn.
 - **[Average Typing Speed Chart &amp; Live WPM Test](https://www.moderntrendsnow.store/tools/average-typing-speed-test)** - Measures Net WPM, CPM, accuracy percentage, and typing speed bell curve percentile vs the 40 WPM global baseline.
 - **[Lumens to Watts Converter &amp; Desk Lux Calculator](https://www.moderntrendsnow.store/tools/lumens-to-watts-calculator)** - Converts brightness in lumens (150, 450, 800, 850, 1600 lm) into LED, CFL, halogen, and classic incandescent wattages.
+- **[eDPI Calculator &amp; Mouse cm/360 Desk Converter](https://www.moderntrendsnow.store/tools/edpi-calculator)** - Computes effective DPI, physical cm/360 turn distance, and cross-game sensitivity parity for Valorant, CS2, Overwatch 2, Apex, and Fortnite.
+- **[CPS Test: Spacebar, Right Click &amp; Keyboard Speed](https://www.moderntrendsnow.store/tools/cps-test)** - Measures real clicks per second (1s to 60s) with anti-repeat guard, live burst curve, Peak 1s CPS, and consistency percentage.
+- **[PC FPS Calculator &amp; Monitor Hz Matcher](https://www.moderntrendsnow.store/tools/fps-calculator)** - Honest Low, Average, and 1% Low FPS ranges across 1080p, 1440p, and 4K with CPU/GPU bottleneck checks.
+- **[How to Clean a Desk Mat &amp; Extended Mousepad](https://www.moderntrendsnow.store/blog/how-to-clean-desk-mat-and-mousepad-guide)** - Material safety matrix for cloth, wool felt, leather, and RGB mats.
+- **[What Is a Good CPS Score? Mouse vs Spacebar Guide](https://www.moderntrendsnow.store/blog/good-cps-score-benchmarks-mouse-vs-spacebar-guide)** - Clicking method benchmarks, switch debounce timing, and wrist safety.
+- **[Cable Management Box vs Under-Desk Tray Guide](https://www.moderntrendsnow.store/blog/cable-management-box-vs-under-desk-tray-guide)** - Heat safety rules, internal surge-strip sizing, and no-drill sit-stand tradeoffs.
 - **[Where &amp; How to Oil a Walking Pad (30-Hour Rule)](https://www.moderntrendsnow.store/blog/how-to-lubricate-and-oil-a-walking-pad-guide)** - Silicone deck maintenance protocol to eliminate motor overheating and belt friction.
 - **Tools Hub:** [https://www.moderntrendsnow.store/tools](https://www.moderntrendsnow.store/tools)
 
