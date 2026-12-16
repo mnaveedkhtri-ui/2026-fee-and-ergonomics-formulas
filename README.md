@@ -31,9 +31,11 @@ If you want to run these calculations interactively with live edge-case toggles,
 - **[eDPI Calculator &amp; Mouse cm/360 Desk Converter](https://www.moderntrendsnow.store/tools/edpi-calculator)** - Computes effective DPI, physical cm/360 turn distance, and cross-game sensitivity parity for Valorant, CS2, Overwatch 2, Apex, and Fortnite.
 - **[CPS Test: Spacebar, Right Click &amp; Keyboard Speed](https://www.moderntrendsnow.store/tools/cps-test)** - Measures real clicks per second (1s to 60s) with anti-repeat guard, live burst curve, Peak 1s CPS, and consistency percentage.
 - **[PC FPS Calculator &amp; Monitor Hz Matcher](https://www.moderntrendsnow.store/tools/fps-calculator)** - Honest Low, Average, and 1% Low FPS ranges across 1080p, 1440p, and 4K with CPU/GPU bottleneck checks.
+- **[VRAM Calculator (Local AI LLM + Gaming &amp; Windows 11 Check)](https://www.moderntrendsnow.store/tools/vram-calculator)** - Calculates DeepSeek R1 14B, Llama, Qwen, and 4K gaming GPU memory plus RTX 5090/5080/5070/4090 comparison.
 - **[How to Clean a Desk Mat &amp; Extended Mousepad](https://www.moderntrendsnow.store/blog/how-to-clean-desk-mat-and-mousepad-guide)** - Material safety matrix for cloth, wool felt, leather, and RGB mats.
 - **[What Is a Good CPS Score? Mouse vs Spacebar Guide](https://www.moderntrendsnow.store/blog/good-cps-score-benchmarks-mouse-vs-spacebar-guide)** - Clicking method benchmarks, switch debounce timing, and wrist safety.
 - **[Cable Management Box vs Under-Desk Tray Guide](https://www.moderntrendsnow.store/blog/cable-management-box-vs-under-desk-tray-guide)** - Heat safety rules, internal surge-strip sizing, and no-drill sit-stand tradeoffs.
+- **[PC Cable Management Guide (Inside Case + Behind Desk)](https://www.moderntrendsnow.store/blog/pc-cable-management-guide)** - Modular PSU routing order, 12VHPWR 35 mm bend safety, fan hubs, and clean rear desk runs.
 - **[Where &amp; How to Oil a Walking Pad (30-Hour Rule)](https://www.moderntrendsnow.store/blog/how-to-lubricate-and-oil-a-walking-pad-guide)** - Silicone deck maintenance protocol to eliminate motor overheating and belt friction.
 - **Tools Hub:** [https://www.moderntrendsnow.store/tools](https://www.moderntrendsnow.store/tools)
 
