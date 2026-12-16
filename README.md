@@ -37,6 +37,7 @@ If you want to run these calculations interactively with live edge-case toggles,
 - **[Cable Management Box vs Under-Desk Tray Guide](https://www.moderntrendsnow.store/blog/cable-management-box-vs-under-desk-tray-guide)** - Heat safety rules, internal surge-strip sizing, and no-drill sit-stand tradeoffs.
 - **[PC Cable Management Guide (Inside Case + Behind Desk)](https://www.moderntrendsnow.store/blog/pc-cable-management-guide)** - Modular PSU routing order, 12VHPWR 35 mm bend safety, fan hubs, and clean rear desk runs.
 - **[Where &amp; How to Oil a Walking Pad (30-Hour Rule)](https://www.moderntrendsnow.store/blog/how-to-lubricate-and-oil-a-walking-pad-guide)** - Silicone deck maintenance protocol to eliminate motor overheating and belt friction.
+- **Printable Cheat Sheets:** [2026 Ergonomic Desk Height Reference](https://peaceful-nasturtium-9dd46f.netlify.app/) | [2026 GPU VRAM &amp; Local AI Cheat Sheet](https://green-cell-6b3f.naveedkhtri7.workers.dev/)
 - **Tools Hub:** [https://www.moderntrendsnow.store/tools](https://www.moderntrendsnow.store/tools)
 
 ---
