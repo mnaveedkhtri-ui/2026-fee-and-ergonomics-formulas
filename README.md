@@ -37,6 +37,16 @@ If you want to run these calculations interactively with live edge-case toggles,
 - **[Cable Management Box vs Under-Desk Tray Guide](https://www.moderntrendsnow.store/blog/cable-management-box-vs-under-desk-tray-guide)** - Heat safety rules, internal surge-strip sizing, and no-drill sit-stand tradeoffs.
 - **[PC Cable Management Guide (Inside Case + Behind Desk)](https://www.moderntrendsnow.store/blog/pc-cable-management-guide)** - Modular PSU routing order, 12VHPWR 35 mm bend safety, fan hubs, and clean rear desk runs.
 - **[Where &amp; How to Oil a Walking Pad (30-Hour Rule)](https://www.moderntrendsnow.store/blog/how-to-lubricate-and-oil-a-walking-pad-guide)** - Silicone deck maintenance protocol to eliminate motor overheating and belt friction.
+- **[Free Citation Generator (IEEE, AMA 11th, Chicago 17th, APA 7th, MLA 9th & BibTeX)](https://www.moderntrendsnow.store/tools/citation-generator)** - Zero-login academic reference builder with local saved bibliography list and `.txt` / `.bib` export for Overleaf.
+- **[Italics & Cursive Text Generator (10 Copy-Paste Unicode Styles)](https://www.moderntrendsnow.store/tools/italics-cursive-text-generator)** - Sans/serif italics, bold italics, cursive script, gothic calligraphy, outline, and monospace with live social bio previews.
+- **[Reading Speed Test (Effective WPM + Quiz + RSVP Trainer)](https://www.moderntrendsnow.store/tools/reading-speed-test)** - Measures raw and comprehension-adjusted Effective WPM with a lightweight pacing drill.
+- **[Free Print Test Page (Color CMYK, B&W Grayscale & Nozzle Purge)](https://www.moderntrendsnow.store/tools/print-test-page)** - Print-ready diagnostic sheets for streaks, blank pages, and missing ink channels.
+- **[Discord Font Generator (Markdown & Unicode)](https://www.moderntrendsnow.store/tools/discord-font-generator)** - Live UTF-16 meter and copy-paste Discord text formatting.
+- **[IEEE vs AMA 11th vs Chicago 17th Citation Guide (2026)](https://www.moderntrendsnow.store/blog/ieee-vs-ama-vs-chicago-citation-format-guide)** - Side-by-side matrix and journal/website/book examples.
+- **[Average Reading Speed Chart (WPM) + Speed Guide](https://www.moderntrendsnow.store/blog/average-reading-speed-wpm-chart-and-how-to-read-faster-guide)** - Adult WPM tiers, Effective WPM formula, and annual books-per-year math.
+- **[Printer Printing Lines, Blank Pages or Missing Color? Fix Guide](https://www.moderntrendsnow.store/blog/printer-printing-lines-blank-missing-color-fix-guide)** - Step-by-step nozzle diagnostic and purge guide.
+- **[Standing Desk Height Chart (5ft 0in to 6ft 4in)](https://www.moderntrendsnow.store/tools/standing-desk-height-chart)** & **[34" Ultrawide vs Dual 27" Monitor Size Calculator](https://www.moderntrendsnow.store/tools/ultrawide-vs-dual-monitor-calculator)** - Exact spatial fit and ISO 9241-5 ergonomic elevation checks.
+- **[Open CSV Dataset (Figshare / Zenodo / Kaggle Ready)](./2026-ergonomic-desk-standards.csv)** - Machine-readable ISO 9241-5 table (`5'0"` to `6'4"`).
 - **Printable Cheat Sheets:** [2026 Ergonomic Desk Height Reference](https://peaceful-nasturtium-9dd46f.netlify.app/) | [2026 GPU VRAM &amp; Local AI Cheat Sheet](https://green-cell-6b3f.naveedkhtri7.workers.dev/)
 - **Tools Hub:** [https://www.moderntrendsnow.store/tools](https://www.moderntrendsnow.store/tools)
 
